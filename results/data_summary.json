@@ -1,0 +1,29 @@
+{
+  "image_shape": [
+    28,
+    28
+  ],
+  "pixel_type": "uint8",
+  "train_pixel_min": 0,
+  "train_pixel_max": 255,
+  "class_counts": {
+    "train": {
+      "normal": 1214,
+      "pneumonia": 3494
+    },
+    "val": {
+      "normal": 135,
+      "pneumonia": 389
+    },
+    "test": {
+      "normal": 234,
+      "pneumonia": 390
+    }
+  },
+  "val_majority_baseline_accuracy": 0.7424,
+  "exact_duplicates": {
+    "val_images_also_in_train": 8,
+    "test_images_also_in_train": 0,
+    "test_images_also_in_val": 0
+  }
+}

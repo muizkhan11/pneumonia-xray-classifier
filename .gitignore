@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Dataset (downloaded by the code, not ours to re-upload)
+data/
+
+# Python and tool caches
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor / system files
+.vscode/
+.idea/
+.DS_Store
